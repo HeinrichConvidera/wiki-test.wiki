@@ -1,6 +1,6 @@
 # Images
 
-![Black-Hole](images/black_hole_resize_md.jpg)
+![Black-Hole](images/default.svg)
 
 
 ```bash
@@ -16,5 +16,5 @@ git commit -m 'add images'
 git push
 
 # add image to wiki page
-![Black-Hole](images/black_hole_resize_md.jpg)
+![Black-Hole](images/default.svg)
 ```
